@@ -1,4 +1,5 @@
 node_modules
+dist
 
 # Yarn
 .yarn/*
@@ -9,5 +10,4 @@ node_modules
 !.yarn/sdks
 !.yarn/versions
 
-# Generated content
-dist
+.task

@@ -5,7 +5,7 @@
     "name": "@dead-harbour/scss-rigging",
     "packageManager": "yarn@4.19.0",
     "type": "module",
-    "version": "1.0.10",
+    "version": "1.0.11",
     "files": [
         "scss",
         "dist"
@@ -29,12 +29,12 @@
         }
     },
     "dependencies": {
+        "@dead-harbour/shipshape": "^1.0.12",
         "sass": "^2.3.0"
     },
     "devDependencies": {
-        "@dead-harbour/shipshape": "^1.0.10",
         "@stylistic/stylelint-config": "^6.1.0",
-        "@stylistic/stylelint-plugin": "^6.1.0",
+        "@stylistic/stylelint-plugin": "^6.1.1",
         "@types/node": "^26.6.12",
         "knip": "^6.58.0",
         "oxfmt": "^0.84.0",
@@ -51,9 +51,7 @@
         "sass": ">=1.100"
     },
     "scripts": {
-        "build": "tsc -p tsconfig.json",
-        "lint": "oxlint . --fix; oxfmt; yarn stylelint '**/*.scss'",
-        "sanity": "yarn typecheck && yarn lint && yarn knip",
-        "typecheck": "tsc -p tsconfig.json --noEmit"
+        "build": "yarn clean; tsc -p tsconfig.json",
+        "clean": "rm -rf dist"
     }
 }

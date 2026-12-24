@@ -5,7 +5,7 @@ $desktop-width: 1920px;
 /**
  * size : One of 'mobile', 'tablet', or 'desktop'.
  */
-@mixin device($size : 'mobile') {
+@mixin device($size: 'mobile') {
   @if $size == 'mobile' {
     @media screen and (max-width: $mobile-width) {
       @content;

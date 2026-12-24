@@ -75,9 +75,9 @@ __metadata:
   version: 0.0.0-use.local
   resolution: "@dead-harbour/scss-rigging@workspace:."
   dependencies:
-    "@dead-harbour/shipshape": "npm:^1.0.10"
+    "@dead-harbour/shipshape": "npm:^1.0.12"
     "@stylistic/stylelint-config": "npm:^6.1.0"
-    "@stylistic/stylelint-plugin": "npm:^6.1.0"
+    "@stylistic/stylelint-plugin": "npm:^6.1.1"
     "@types/node": "npm:^26.6.12"
     knip: "npm:^6.58.0"
     oxfmt: "npm:^0.84.0"
@@ -95,9 +95,9 @@ __metadata:
   languageName: unknown
   linkType: soft
 
-"@dead-harbour/shipshape@npm:^1.0.10":
-  version: 1.0.10
-  resolution: "@dead-harbour/shipshape@npm:1.0.10::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40dead-harbour%2Fshipshape%2F1.0.10%2F153b96defd82fb4d58d0006b0359c093a3bfc85b"
+"@dead-harbour/shipshape@npm:^1.0.12":
+  version: 1.0.12
+  resolution: "@dead-harbour/shipshape@npm:1.0.12::__archiveUrl=https%3A%2F%2Fnpm.pkg.github.com%2Fdownload%2F%40dead-harbour%2Fshipshape%2F1.0.12%2F5cb159b4fdb2d6d1c7840be24c43c36259b812c9"
   dependencies:
     "@stylistic/stylelint-config": "npm:^6.1.0"
     "@stylistic/stylelint-plugin": "npm:^6.1.0"
@@ -105,7 +105,7 @@ __metadata:
     stylelint-config-standard: "npm:^41.1.0"
     stylelint-config-standard-scss: "npm:^18.0.0"
     stylelint-scss: "npm:^7.5.0"
-  checksum: 10c0/25a8aa8a6d3e68f68a93b519337ed9c0823ec210829402238bcd70cea79d945be3357457b42d77e46f0d49bcb0fc78235dee5351323973a457cfd7e5b8f5f891
+  checksum: 10c0/1f6aa6b918dddfa27dea41d3bcd0c270acc21c4b06d3d9c23bda70c0b528beb0b93ec6f32ac080bdff545f586f5515128b464a9ee79a73f29c29af25c045d7aa
   languageName: node
   linkType: hard
 
@@ -886,9 +886,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@stylistic/stylelint-plugin@npm:^6.0.0, @stylistic/stylelint-plugin@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "@stylistic/stylelint-plugin@npm:6.1.0"
+"@stylistic/stylelint-plugin@npm:^6.0.0, @stylistic/stylelint-plugin@npm:^6.1.0, @stylistic/stylelint-plugin@npm:^6.1.1":
+  version: 6.1.1
+  resolution: "@stylistic/stylelint-plugin@npm:6.1.1"
   dependencies:
     "@csstools/css-parser-algorithms": "npm:^4.0.3"
     "@csstools/css-tokenizer": "npm:^4.0.3"
@@ -899,7 +899,7 @@ __metadata:
     style-search: "npm:^0.1.0"
   peerDependencies:
     stylelint: ^18.1.0
-  checksum: 10c0/0661297b127dd7e71ec393b52b754fee3bacbe0e8c129aa3183948a1d00ceabefec8b32d94745aab5756d8c9f06f501d258a3b9461155a4e6eb963d384d0b812
+  checksum: 10c0/bcc8e2f7ae706184785a3481b27e912db03c296dc16f385129d09f87436df10180367af3bc7d4688ca47565ea68dc765dd096fc6cb68625f01371ca4ba36904f
   languageName: node
   linkType: hard
 

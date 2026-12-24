@@ -4,28 +4,24 @@
 @use '../common/functions/coloring' as coloring;
 
 $backgrounds: ();
-$texts: (
-);
-$borders: (
-);
-$box-shadows: (
-);
-$text-shadows: (
-);
+$texts: ();
+$borders: ();
+$box-shadows: ();
+$text-shadows: ();
 
 @mixin hover-style($color) {
-  @content('', $color);
+  @content ('', $color);
 
   @if coloring.is-color($color) {
     @if coloring.color-for-background($color) == #000 {
-      @content('.btn:not(:disabled):hover', coloring.monochrome($color, -0.4));
-      @content('.input:not(:disabled):hover', coloring.monochrome($color, -0.4));
-      @content('.hvr:hover', coloring.monochrome($color, -0.4));
+      @content ('.btn:not(:disabled):hover', coloring.monochrome($color, -0.4));
+      @content ('.input:not(:disabled):hover', coloring.monochrome($color, -0.4));
+      @content ('.hvr:hover', coloring.monochrome($color, -0.4));
     }
     @else {
-      @content('.btn:not(:disabled):hover', coloring.monochrome($color, 0.25));
-      @content('.input:not(:disabled):hover', coloring.monochrome($color, 0.25));
-      @content('.hvr:hover', coloring.monochrome($color, 0.25));
+      @content ('.btn:not(:disabled):hover', coloring.monochrome($color, 0.25));
+      @content ('.input:not(:disabled):hover', coloring.monochrome($color, 0.25));
+      @content ('.hvr:hover', coloring.monochrome($color, 0.25));
     }
   }
 }
@@ -40,15 +36,11 @@ $text-shadows: (
       $def: list.append($def, $rule-name);
     }
     @else {
-      $def: (
-        $rule-name
-      );
+      $def: ($rule-name);
     }
   }
   @else {
-    $def: (
-      $rule-name
-    );
+    $def: ($rule-name);
   }
 
   @return map.set($map, $key, $def);

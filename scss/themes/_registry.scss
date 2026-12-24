@@ -2,8 +2,7 @@
 @use 'sass:meta';
 @use 'sass:string';
 
-$theme-map: (
-);
+$theme-map: ();
 
 @function repl($str, $from, $to) {
   $index: string.index($str, $from);
@@ -32,7 +31,7 @@ $theme-map: (
       $b: repl-recur($b, $merge-theme, $theme);
     }
 
-    @debug ('mapping value'$a$b);
+    @debug ('mapping value' $a $b);
 
     $v: map.set($v, $a, $b);
   }
@@ -41,7 +40,7 @@ $theme-map: (
 }
 
 @mixin register-theme($name, $theme) {
-  @debug ('register theme'$name);
+  @debug ('register theme' $name);
 
   @if map.has-key($theme-map, $name) {
     $merge-theme: map.get($theme-map, $name);
@@ -49,7 +48,7 @@ $theme-map: (
     @debug ('merging with existing', $merge-theme);
 
     @each $k, $v in $theme {
-      @debug ($k$v);
+      @debug ($k $v);
 
       @if meta.type-of($v) == map {
         $v: repl-recur($v, $merge-theme, $theme);
@@ -70,7 +69,12 @@ $theme-map: (
     @debug ('defining new theme', $name);
 
     $theme: repl-recur($theme, (), $theme);
-    $theme-map: map.merge($theme-map, (#{$name}: $theme)) !global;
+    $theme-map: map.merge(
+      $theme-map,
+      (
+        #{$name}: $theme
+      )
+    ) !global;
   }
 }
 

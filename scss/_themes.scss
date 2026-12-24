@@ -39,7 +39,7 @@
   @include tea.register;
 }
 
-@include use-tomato() {
+@mixin use-tomato() {
   @include tomato.register;
 }
 
