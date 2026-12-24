@@ -91,6 +91,7 @@ __metadata:
     stylelint-scss: "npm:^7.5.0"
     typescript: "npm:^7.1.2"
   peerDependencies:
+    "@dead-harbour/shipshape": ">=1"
     sass: ">=1.100"
   languageName: unknown
   linkType: soft

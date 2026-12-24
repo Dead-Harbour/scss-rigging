@@ -5,7 +5,7 @@
     "name": "@dead-harbour/scss-rigging",
     "packageManager": "yarn@4.19.0",
     "type": "module",
-    "version": "1.0.11",
+    "version": "1.0.12",
     "files": [
         "scss",
         "dist"
@@ -29,10 +29,10 @@
         }
     },
     "dependencies": {
-        "@dead-harbour/shipshape": "^1.0.12",
         "sass": "^2.3.0"
     },
     "devDependencies": {
+        "@dead-harbour/shipshape": "^1.0.12",
         "@stylistic/stylelint-config": "^6.1.0",
         "@stylistic/stylelint-plugin": "^6.1.1",
         "@types/node": "^26.6.12",
@@ -48,6 +48,7 @@
         "typescript": "^7.1.2"
     },
     "peerDependencies": {
+        "@dead-harbour/shipshape": ">=1",
         "sass": ">=1.100"
     },
     "scripts": {
